@@ -1,0 +1,33 @@
+:root {
+  /* Grayscale */
+  --gray-0: #FFFFFF;
+  --gray-1: #F5F5F5;
+  --gray-2: #E5E5E5;
+  --gray-3: #D4D4D4;
+  --gray-5: #737373;
+  --gray-7: #404040;
+  --gray-8: #262626;
+
+  /* Accent */
+  --accent: #2563EB;
+  --accent-light: #DBEAFE;
+
+  /* Border */
+  --border: 1px solid var(--gray-3);
+
+  /* Typography scale */
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+}
